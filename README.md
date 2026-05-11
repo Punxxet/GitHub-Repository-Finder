@@ -62,8 +62,6 @@ This project uses the public **GitHub REST API** — no API key required.
 GET https://api.github.com/search/repositories?q=language:{lang}&sort=stars&order=desc&per_page=5
 ```
 
-> **Note:** The GitHub API has a rate limit of **60 requests/hour** for unauthenticated requests. If you hit the limit, you'll see the error state. Wait a minute and retry.
-
 ---
 
 ## 🛠️ Built With
