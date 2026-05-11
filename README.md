@@ -12,7 +12,7 @@ A clean, minimal web app to discover top GitHub repositories by programming lang
 
 ---
 
-Project-URL(https://punxxet.github.io/GitHub-Repository-Finder/)
+Project-URL([https://punxxet.github.io/GitHub-Repository-Finder/](https://roadmap.sh/projects/github-random-repo))
 
 ## ✨ Features
 
